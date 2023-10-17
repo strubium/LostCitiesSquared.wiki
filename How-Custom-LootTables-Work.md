@@ -33,4 +33,10 @@ Here is a example from conditions.json. <code>"factor"</code> is the chance for 
         "inpart": "rail_dungeon2"
       },
 ```
-If you want your LootTable to spawn in multiable  
+If you want your LootTable to spawn in more than one building, but not all of them, you must make another factor amout. (Ex: Don't do "inpart": "rail_dungeon2", "rail_dungeon" )
+
+## Registering your LootTable
+You're nearly done! But you must register you LootTable in <code>src/main/java/mcjty/lostcities/setup/ModSetup.java</code> 
+
+Example:
+<code>LootTableList.register(new ResourceLocation(LostCities.MODID, "chests/lostcitychest"));</code>   
